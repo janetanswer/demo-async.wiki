@@ -4,3 +4,4 @@
 ## 参考文档
 * [异步模式](https://www.cnblogs.com/guogangj/p/5457959.html) 
 * [Future选型](https://www.cnblogs.com/dennyzhangdd/p/7010972.html)
+* [completablefuture-tutorial](https://www.callicoder.com/java-8-completablefuture-tutorial/)
