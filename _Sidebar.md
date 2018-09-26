@@ -1,5 +1,5 @@
 ## 说明文档
-* [使用说明](https://github.com/janetanswer/demo-async/wiki/%E7%AE%80%E8%BF%B0)
+* [使用说明](https://github.com/janetanswer/demo-async/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
 ## 参考文档
 * [异步模式](https://www.cnblogs.com/guogangj/p/5457959.html) 
