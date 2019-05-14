@@ -1,5 +1,10 @@
-# 1.Java线程池
-ThreadPoolExecutor
+# 1.结构化并发应用程序
+&nbsp;&nbsp;&nbsp;&nbsp;大多数的并发应用程序都是围绕TaskExecution来构造的。 
+
+&nbsp;&nbsp;&nbsp;&nbsp;当围绕TaskExecution来设计应用程序结构时，第一步就是要找出清晰的任务边界。在理想情况下，各个任务之间是相互独立的：任务并不依赖于其它任务的状态、结果或者边界效应。独立性有助于实现并发，因为如果存在足够多的处理资源，那么这些独立的任务都可以并行执行。每项任务还应该表示应用程序的一小部分处理能力。
+
+&nbsp;&nbsp;&nbsp;&nbsp;大多数的
+
 
 
 https://www.cnblogs.com/yixianyixian/p/7723267.html
