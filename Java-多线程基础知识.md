@@ -1,6 +1,6 @@
 # 1.Java线程状态
 ![avatar](https://img-blog.csdn.net/20130513144515474)  
-![avatar](https://images2015.cnblogs.com/blog/716271/201703/716271-20170320112245721-1831918220.jpg)  
+![avatar](https://upload-images.jianshu.io/upload_images/7896890-7b69db5925631d29.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)  
 
 线程共包括以下5种状态。
 1. 新建状态(New)         : 线程对象被创建后，就进入了新建状态。例如，Thread thread = new Thread()。
